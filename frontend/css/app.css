@@ -1,0 +1,168 @@
+:root {
+    --background-color: #F1F1F1;
+    --black-color: #222222;
+    --light-shadow: #D1D1D1;
+    --dark-shadow: #666666;
+    --selected-color: #D1D1D1;
+    --hover-color: #bbbbbb;
+    --positive-color: #a2ca02;
+    --negative-color: #f44528;
+}
+
+@font-face {
+    font-family: 'Tusker Grotesk 5500';
+    src: url('/font/TuskerGrotesk-5500Medium.eot');
+    src: local('Tusker Grotesk 5500 Medium'), local('TuskerGrotesk-5500Medium'),
+        url('/font/TuskerGrotesk-5500Medium.eot?#iefix') format('embedded-opentype'),
+        url('/font/TuskerGrotesk-5500Medium.woff2') format('woff2'),
+        url('/font/TuskerGrotesk-5500Medium.woff') format('woff'),
+        url('/font/TuskerGrotesk-5500Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    background-color: var(--background-color);
+    font-family: 'Tusker Grotesk 5500';
+    color: var(--black-color);
+}
+
+.input-validation {
+    padding: 1rem 0.5rem;
+    border: none;
+    border-radius: 10px;
+    width: 30vw;
+    font-size: 1rem;
+}
+
+.button {
+    padding: 0.2rem 2rem;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-color: var(--positive-color);
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.button-validation {
+    padding: 0.2rem 2rem;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-color: var(--negative-color);
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.button-validation:hover {
+    background-color: white;
+    border: 1px solid var(--negative-color);
+}
+
+.header_link {
+    background-color: var(--black-color);
+}
+
+.header_icon {
+    width: 3rem;
+}
+
+.header_icon:hover {
+    cursor: pointer;
+}
+
+.header_message {
+    background-color: var(--selected-color);
+}
+
+.entity_item {
+    width: 55%;
+    background-color: var(--light-shadow);
+    color: var(--black-color);
+}
+
+.entity_item:hover {
+    cursor: pointer;
+    background-color: var(--hover-color);
+}
+
+.entity_item_icon {
+    width: 2rem;
+}
+
+.nav_card {
+    background-color: var(--selected-color);
+    width: 10rem;
+    color: var(--dark-shadow);
+}
+
+.nav_card:hover {
+    cursor: pointer;
+    background-color: var(--hover-color);
+}
+
+.nav_card_icon {
+    width: 2rem;
+}
+
+.list_link {
+    display: flex;
+    justify-self: end;
+    margin: 1rem 5vw;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.carousel_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.slide_container {
+    width: 80vw; /* largura visível */
+    overflow: hidden;
+}
+
+.slide_container > div {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.slide {
+    min-width: 80vw;
+    background-color: white;
+    color: var(--positive-color);
+    border-radius: 16px;
+    cursor: pointer;
+    padding: 1rem;
+}
+
+.carousel_button {
+    width: 3rem;
+    cursor: pointer;
+    margin: 1rem;
+}
